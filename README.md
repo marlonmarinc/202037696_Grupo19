@@ -8,6 +8,7 @@ Repositorio colaborativo del **Grupo 19** para el desarrollo de los scripts en P
 | :--- | :--- | :--- | :--- |
 | Marlon Marín Cardona | `@marlonmarinc` | `marlon-aportes` | `tarea2_marlon.py`, `tarea3_marlon.py` |
 | Brahian | — | `aportes_brahian` | `tarea2_brahian.py`, `tarea3_brahian.py` |
+| Michael Antonio Herrera Zarate | @MichaelHe96 | `Michael-aportes` | `tarea2_michael.py`, `tarea3_michael.py` |
 
 ## Estructura del repositorio
 
@@ -17,4 +18,6 @@ Repositorio colaborativo del **Grupo 19** para el desarrollo de los scripts en P
 ├── tarea2_marlon.py
 ├── tarea2_brahian.py
 ├── tarea3_marlon.py
-└── tarea3_brahian.py
+├── tarea3_brahian.py
+├── tarea2_michael.py
+└── tarea3_michael.py
