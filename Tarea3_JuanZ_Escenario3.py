@@ -1,21 +1,27 @@
 #Diccionario de registros
 modbus_tuf = { 
-"0x01": {"unit": "m3/h", 
-"multiplier": 0.1, 
-"modbus_type": "Holding"}, 
-"0x03": {"unit": "m/s", 
-"multiplier": 0.01, 
-"modbus_type": "Input"}, 
-"0x09": {"unit": "m3", 
-"multiplier": 1.0, 
-"modbus_type": "Holding"} 
+   "0x01": {
+       "unit": "m3/h", 
+       "multiplier": 0.1, 
+       "modbus_type": "Holding"
+       }, 
+   "0x03": {
+       "unit": "m/s", 
+       "multiplier": 0.01, 
+       "modbus_type": "Input"
+       }, 
+   "0x09": {
+       "unit": "m3", 
+        "multiplier": 1.0, 
+        "modbus_type": "Holding"
+       } 
 }
 
 # Script de Consulta 
-for i in range(5): 
+for i in range(3): 
     registro = input("Ingrese la dirección Hexadecimal: ").strip().lower() 
     
- # Consulta segura usando .get() 
+    # Consulta segura usando .get() 
     datos_registro = modbus_tuf.get(registro) 
     
     if datos_registro: 
